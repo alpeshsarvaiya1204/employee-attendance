@@ -160,7 +160,4 @@ Example: `GET /attendance?date=2026-12-10`
 
 ## Author 
 
-**ALPESH SARVAIYA❤️‍🩹**"# Employee_Attendance" 
-"# Employee_Attendance" 
-"# employee-attendance" 
-"# employee-attendance" 
+**ALPESH SARVAIYA❤️‍🩹**
